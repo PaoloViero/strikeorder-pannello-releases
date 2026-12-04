@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzclM0YjdtQ2NYcTUxWnFKbytGeXJaRHRzYWwzMmpJYWQxWnplbTh0eU9CWHFTa3c1SXhQYVdYWTF1VDZwZk95cWZnQ21oWUJSUTRWWVNJOUVSYUUyVmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUxMzk5CWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xNQpGK0hOQ29jc2xlWnZ2cUpTS2F1VFZwRnJtQy9kamM3SGdJVTNSaUR6VjdOcFhBU0duWWpySWgxbGJwNWUyWjFPTUl0dmFnREF4S2FWUFNIUlF1amlEUT09Cg==",
-                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.15/StrikeOrder-Control-Panel_2.1.15_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzclUxYW5sSW5WSmJMRlU4QWFhNnhCQWxYRVdOVTF0WkZ5d3FablJvNTNyaHpHVUFyRTllcXY0TDJ2NTBuVE1QbC9GVXV2VkhUeVVUM3pXUGhibERRMkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzczODAyCWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xNgo4RGV1SjZEaUg4YUhLaFlCaUNJM01YdzhFWkU1QWViNmhQMzVmT1pUM3F5OE8xclg0WmlKdlRndUxKNkY3eVl5TUwrL0ZtOThoNVZhdld6amJlN2xDUT09Cg==",
+                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.16/StrikeOrder-Control-Panel_2.1.16_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-01T18:57:15Z",
-    "version":  "2.1.15",
-    "notes":  "Fine Giornata: partite della giornata per tariffa (da USBowling, gratuite comprese) e totale partite. Funziona anche con le versioni vecchie di USBowling (prepagato e vendite visti nel Live Bar, nella Chiusura Pista e nel Fine Giornata)."
+    "pub_date":  "2026-12-04T08:58:15Z",
+    "version":  "2.1.16",
+    "notes":  "Lavoratori: le ore dei dipendenti via e-mail al responsabile il primo di ogni mese, con il file Excel allegato (Lavoratori -\u003e Impostazioni)."
 }
