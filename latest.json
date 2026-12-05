@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzclUxYW5sSW5WSmJMRlU4QWFhNnhCQWxYRVdOVTF0WkZ5d3FablJvNTNyaHpHVUFyRTllcXY0TDJ2NTBuVE1QbC9GVXV2VkhUeVVUM3pXUGhibERRMkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzczODAyCWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xNgo4RGV1SjZEaUg4YUhLaFlCaUNJM01YdzhFWkU1QWViNmhQMzVmT1pUM3F5OE8xclg0WmlKdlRndUxKNkY3eVl5TUwrL0ZtOThoNVZhdld6amJlN2xDUT09Cg==",
-                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.16/StrikeOrder-Control-Panel_2.1.16_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzcmZaMlN5dUNYeW5rc0dkaEgrQUhTRnd6cEJ3NEp1ZjZDOWpqSTJyMnk2VDdUWWxhZ09rK2ZvVmlPYitabEVxL2N3WmdrRG1Qa1k4OVVsMWhjcGlGNkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEwOTM1CWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xNwp4S3hQalZxNlRzNWplQlVDM1dvZHJzdE9ueUJsM3hJTVZCdEpiWjU1NHNwSWRMN09Fd3FDMW9wVVp1UXl6MG9ZMjQzNFZ5QVduZS8wZjZZdGFtd1NDUT09Cg==",
+                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.17/StrikeOrder-Control-Panel_2.1.17_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-04T08:58:15Z",
-    "version":  "2.1.16",
-    "notes":  "Lavoratori: le ore dei dipendenti via e-mail al responsabile il primo di ogni mese, con il file Excel allegato (Lavoratori -\u003e Impostazioni)."
+    "pub_date":  "2026-12-05T07:54:12Z",
+    "version":  "2.1.17",
+    "notes":  "Aggiornamento StrikeOrder Control Panel versione 2.1.17."
 }
