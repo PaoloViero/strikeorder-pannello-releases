@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzcmZaMlN5dUNYeW5rc0dkaEgrQUhTRnd6cEJ3NEp1ZjZDOWpqSTJyMnk2VDdUWWxhZ09rK2ZvVmlPYitabEVxL2N3WmdrRG1Qa1k4OVVsMWhjcGlGNkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEwOTM1CWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xNwp4S3hQalZxNlRzNWplQlVDM1dvZHJzdE9ueUJsM3hJTVZCdEpiWjU1NHNwSWRMN09Fd3FDMW9wVVp1UXl6MG9ZMjQzNFZ5QVduZS8wZjZZdGFtd1NDUT09Cg==",
-                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.17/StrikeOrder-Control-Panel_2.1.17_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzcllHbGh5am8yczJEWnJiajc4a3g0Y0lkYnAzSUxzYVRmaklmSThhWDBmdnE0dE4waFZpb1NEVzVrRCtqZWpWRERHZUEwSkRneExhdGtPcEdRenNITkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2NDcwCWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xOApvcFV6b2kyTkUxbjdBUGdvREozckZLSDFaNjdGSnEwTUFOWXBSY0Y0REZVTnNQcGx1dWpFMVdqWng2RjRmYTlmaUJEZjdweGd3eFgwT1hJWXFrcXlBdz09Cg==",
+                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.18/StrikeOrder-Control-Panel_2.1.18_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-05T07:54:12Z",
-    "version":  "2.1.17",
-    "notes":  "Aggiornamento StrikeOrder Control Panel versione 2.1.17."
+    "pub_date":  "2026-12-06T08:42:01Z",
+    "version":  "2.1.18",
+    "notes":  "F1 EasyCoin, F2 StrikeOrder, F3 Fuori di Goal: passaggio veloce tra i programmi"
 }
