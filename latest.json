@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzcllHbGh5am8yczJEWnJiajc4a3g0Y0lkYnAzSUxzYVRmaklmSThhWDBmdnE0dE4waFZpb1NEVzVrRCtqZWpWRERHZUEwSkRneExhdGtPcEdRenNITkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2NDcwCWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xOApvcFV6b2kyTkUxbjdBUGdvREozckZLSDFaNjdGSnEwTUFOWXBSY0Y0REZVTnNQcGx1dWpFMVdqWng2RjRmYTlmaUJEZjdweGd3eFgwT1hJWXFrcXlBdz09Cg==",
-                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.18/StrikeOrder-Control-Panel_2.1.18_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzcmEvelordFYvQnpFVC8yMTBWRzk0Tk8xNWJ5OUc3alk4angxdGdJSXRsRkhzRXNscUxSZWxleEc2Rk9jRzZyWDV6OXZRNHJIa2tnSGc2TmJkb3lFaUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1NTAzCWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xOQpBdTFMVEFWTDJJR2d0KzM0aUZibXlaejFXWEMrWTZucDRsQ1pVd0hOcUhkdm0vdTA5aFJTVmtNMDVJQ25WUVRTMEpBRm1qejdzQjVwczlCUnI5THVDUT09Cg==",
+                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.19/StrikeOrder-Control-Panel_2.1.19_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-06T08:42:01Z",
-    "version":  "2.1.18",
-    "notes":  "F1 EasyCoin, F2 StrikeOrder, F3 Fuori di Goal: passaggio veloce tra i programmi"
+    "pub_date":  "2026-12-12T17:12:13Z",
+    "version":  "2.1.19",
+    "notes":  "Fine Giornata: alla mail e\u0027 allegato il PDF del resoconto, con il totale degli ordini bar dalle piste (solo statistica, non entra nei conti)"
 }
