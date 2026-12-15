@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzcmEvelordFYvQnpFVC8yMTBWRzk0Tk8xNWJ5OUc3alk4angxdGdJSXRsRkhzRXNscUxSZWxleEc2Rk9jRzZyWDV6OXZRNHJIa2tnSGc2TmJkb3lFaUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1NTAzCWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xOQpBdTFMVEFWTDJJR2d0KzM0aUZibXlaejFXWEMrWTZucDRsQ1pVd0hOcUhkdm0vdTA5aFJTVmtNMDVJQ25WUVRTMEpBRm1qejdzQjVwczlCUnI5THVDUT09Cg==",
-                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.19/StrikeOrder-Control-Panel_2.1.19_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzBTdFNkWmMzclNqVWhJWkZoZUNXenViYmlEY09iOEM4R0I0bEJ0cVVuamtKV2NzYkc2clpLVHZQamp2WjE5a2dIYm9Kb1hTS1FaL0NtZWZTQlErdUs5MVkwblMrQUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1NDA4CWZpbGU6U3RyaWtlT3JkZXIgQ29udHJvbCBQYW5lbF8yLjEuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4yMAp2MUdmQnFqTkd6UU9GVFR3ZVR5ME9LeHVLKyt4emZqY2gvOGZRUWNURlEzNk01azJsekFsZE9nTG5BNkVsUU56UHpBSG9TMkx2QktYL05VM3BpZnNDZz09Cg==",
+                                             "url":  "https://github.com/PaoloViero/strikeorder-pannello-releases/releases/download/v2.1.20/StrikeOrder-Control-Panel_2.1.20_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-12T17:12:13Z",
-    "version":  "2.1.19",
-    "notes":  "Fine Giornata: alla mail e\u0027 allegato il PDF del resoconto, con il totale degli ordini bar dalle piste (solo statistica, non entra nei conti)"
+    "pub_date":  "2026-12-15T11:52:12Z",
+    "version":  "2.1.20",
+    "notes":  "Impostazioni, Terminali: il MAC address si vede tutto"
 }
